@@ -1,0 +1,59 @@
+{
+  "id": "business-intelligence",
+  "name": "Business Intelligence Report",
+  "type": "intelligence",
+  "description": "Comprehensive business intelligence report with market insights, competitive analysis, and strategic recommendations",
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive Summary",
+      "type": "text",
+      "data": "This business intelligence report provides comprehensive market insights, competitive analysis, and strategic recommendations for informed decision making.",
+      "config": {}
+    },
+    {
+      "id": "market-intelligence",
+      "title": "Market Intelligence Overview",
+      "type": "text",
+      "data": "intelligence",
+      "config": {}
+    },
+    {
+      "id": "competitor-landscape",
+      "title": "Competitor Landscape",
+      "type": "metrics",
+      "data": "competitorMetrics",
+      "config": { "displayType": "comprehensive" }
+    },
+    {
+      "id": "swot-analysis",
+      "title": "SWOT Analysis",
+      "type": "text",
+      "data": "swotAnalyses",
+      "config": {}
+    },
+    {
+      "id": "market-positioning",
+      "title": "Market Positioning Analysis",
+      "type": "chart",
+      "data": "marketPositions",
+      "config": { "chartType": "scatter", "xAxis": "Price Positioning", "yAxis": "Quality/Service Level" }
+    },
+    {
+      "id": "business-locations",
+      "title": "Key Business Locations",
+      "type": "table",
+      "data": "businesses",
+      "config": {}
+    },
+    {
+      "id": "strategic-insights",
+      "title": "Strategic Insights & Recommendations",
+      "type": "text",
+      "data": "recommendations",
+      "config": {}
+    }
+  ],
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "userId": "system"
+}

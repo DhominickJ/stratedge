@@ -1,0 +1,52 @@
+{
+  "id": "competitor-analysis",
+  "name": "Competitor Analysis Report",
+  "type": "competitor",
+  "description": "Comprehensive competitor analysis including market positioning, SWOT analysis, and competitive metrics",
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive Summary",
+      "type": "text",
+      "data": "This report provides a comprehensive analysis of the competitive landscape, including business locations, competitor metrics, SWOT analyses, and market positioning insights.",
+      "config": {}
+    },
+    {
+      "id": "business-locations",
+      "title": "Business Locations Analyzed",
+      "type": "table",
+      "data": "businesses",
+      "config": {}
+    },
+    {
+      "id": "competitor-metrics",
+      "title": "Competitor Analysis Summary",
+      "type": "metrics",
+      "data": "competitorMetrics",
+      "config": { "displayType": "grid" }
+    },
+    {
+      "id": "swot-analysis",
+      "title": "SWOT Analysis Results",
+      "type": "text",
+      "data": "swotAnalyses",
+      "config": {}
+    },
+    {
+      "id": "market-positioning",
+      "title": "Market Positioning Map",
+      "type": "chart",
+      "data": "marketPositions",
+      "config": { "chartType": "scatter", "xAxis": "Price", "yAxis": "Quality" }
+    },
+    {
+      "id": "competitive-intelligence",
+      "title": "Competitive Intelligence",
+      "type": "text",
+      "data": "intelligence",
+      "config": {}
+    }
+  ],
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "userId": "system"
+}

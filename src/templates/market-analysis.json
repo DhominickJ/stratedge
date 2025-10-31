@@ -1,0 +1,52 @@
+{
+  "id": "market-analysis",
+  "name": "Market Analysis Report",
+  "type": "market",
+  "description": "Detailed market analysis focusing on industry trends, market size, and growth opportunities",
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive Summary",
+      "type": "text",
+      "data": "This market analysis report provides insights into industry trends, market size, growth opportunities, and competitive landscape.",
+      "config": {}
+    },
+    {
+      "id": "market-overview",
+      "title": "Market Overview",
+      "type": "text",
+      "data": "intelligence",
+      "config": {}
+    },
+    {
+      "id": "business-locations",
+      "title": "Business Locations in Market",
+      "type": "table",
+      "data": "businesses",
+      "config": {}
+    },
+    {
+      "id": "market-trends",
+      "title": "Market Trends & Opportunities",
+      "type": "chart",
+      "data": "intelligence.marketTrends",
+      "config": { "chartType": "bar", "title": "Market Trends" }
+    },
+    {
+      "id": "emerging-threats",
+      "title": "Emerging Threats & Challenges",
+      "type": "text",
+      "data": "intelligence.emergingThreats",
+      "config": {}
+    },
+    {
+      "id": "recommendations",
+      "title": "Strategic Recommendations",
+      "type": "text",
+      "data": "recommendations",
+      "config": {}
+    }
+  ],
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "userId": "system"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "swot-analysis",
+  "name": "SWOT Analysis Report",
+  "type": "swot",
+  "description": "Focused SWOT analysis report for strategic planning and business development",
+  "sections": [
+    {
+      "id": "executive-summary",
+      "title": "Executive Summary",
+      "type": "text",
+      "data": "This SWOT analysis report provides a comprehensive evaluation of strengths, weaknesses, opportunities, and threats for strategic decision making.",
+      "config": {}
+    },
+    {
+      "id": "swot-results",
+      "title": "SWOT Analysis Results",
+      "type": "text",
+      "data": "swotAnalyses",
+      "config": {}
+    },
+    {
+      "id": "strategic-recommendations",
+      "title": "Strategic Recommendations",
+      "type": "text",
+      "data": "Based on the SWOT analysis, here are key strategic recommendations for business development and competitive positioning.",
+      "config": {}
+    },
+    {
+      "id": "action-plan",
+      "title": "Action Plan",
+      "type": "text",
+      "data": "Recommended actions based on SWOT findings to leverage strengths, address weaknesses, capitalize on opportunities, and mitigate threats.",
+      "config": {}
+    }
+  ],
+  "createdAt": "2024-01-01T00:00:00.000Z",
+  "userId": "system"
+}
